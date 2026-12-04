@@ -1,5 +1,5 @@
 # Task 6 report
-Student ID: s24072929  
+Student ID: S24072929  
 Variant: 1 (24072929 % 4)
 
 ## Part A — Who will leave?
